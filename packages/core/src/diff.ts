@@ -164,7 +164,7 @@ export function coverageGap(
   const symmetric = new Set<string>();
   for (const name of previousFailed) if (!currentFailed.includes(name)) symmetric.add(name);
   for (const name of currentFailed) if (!previousFailed.includes(name)) symmetric.add(name);
-  return [...symmetric].sort();
+  return [...symmetric].sort((a, b) => a.localeCompare(b));
 }
 
 export interface ScanSide {
