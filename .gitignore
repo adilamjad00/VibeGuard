@@ -17,3 +17,6 @@ dist-test/
 VibeGuard-Build-Tracker.md
 VibeGuard-Starter-Kit.md
 docs/DEMO.md
+
+# Coverage report for SonarQube (CI)
+coverage/
